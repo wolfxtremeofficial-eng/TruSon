@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TruSon - Billing & Payment</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#554336",
+                    "on-surface": "#1b1c1c",
+                    "tertiary": "#5d5f5f",
+                    "background": "#fbf9f8",
+                    "surface-variant": "#e4e2e2",
+                    "secondary-fixed-dim": "#c8c6c6",
+                    "inverse-primary": "#ffb77d",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#f2f0f0",
+                    "on-tertiary-container": "#3a3c3c",
+                    "on-secondary-container": "#656464",
+                    "primary-container": "#f28c28",
+                    "surface-container-low": "#f5f3f3",
+                    "surface-container-high": "#e9e8e7",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "secondary-container": "#e4e2e1",
+                    "error": "#ba1a1a",
+                    "on-background": "#1b1c1c",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#a5a6a6",
+                    "on-primary-fixed-variant": "#6e3900",
+                    "inverse-surface": "#303031",
+                    "surface": "#fbf9f8",
+                    "surface-container-highest": "#e4e2e2",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#ffdcc3",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "surface-tint": "#914d00",
+                    "primary-fixed-dim": "#ffb77d",
+                    "on-primary-container": "#5d2f00",
+                    "on-primary": "#ffffff",
+                    "outline": "#887364",
+                    "on-primary-fixed": "#2f1500",
+                    "primary": "#914d00",
+                    "surface-bright": "#fbf9f8",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container": "#efeded",
+                    "secondary-fixed": "#e4e2e1",
+                    "on-secondary-fixed-variant": "#474747",
+                    "outline-variant": "#dbc2b0",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#5f5e5e",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "surface-dim": "#dbdad9",
+                    "on-secondary": "#ffffff"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "h2": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h1": ["Inter"],
+                    "h3": ["Inter"],
+                    "label-md": ["Inter"],
+                    "label-sm": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background antialiased">
+<header class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+<nav class="flex items-center justify-between px-6 h-16 max-w-7xl mx-auto w-full">
+<div class="text-2xl font-black tracking-tight text-gray-900">TruSon</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-gray-600 font-medium hover:text-orange-500 transition-all duration-200" href="code.html">Home</a>
+<a class="text-gray-600 font-medium hover:text-orange-500 transition-all duration-200" href="customer.html">Dashboard</a>
+<a class="text-orange-600 border-b-2 border-orange-500 pb-1 font-semibold transition-all duration-200" href="payment.html">Billing</a>
+<a class="text-gray-600 font-medium hover:text-orange-500 transition-all duration-200" href="#">Contact</a>
+</div>
+</nav>
+</header>
+<main class="pt-24 pb-20">
+<div class="max-w-4xl mx-auto px-6">
+<h1 class="font-h1 text-4xl mb-8" data-aos="fade-up">Secure Checkout</h1>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+    <div class="lg:col-span-2 space-y-6" data-aos="fade-up" data-aos-delay="100">
+        <!-- Contact Info -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/30">
+            <h2 class="font-h3 mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-primary">person</span> Contact Information</h2>
+            <div class="grid grid-cols-2 gap-4">
+                <input type="text" placeholder="First Name" class="col-span-1 rounded-lg border-gray-300 focus:border-primary focus:ring focus:ring-primary/20">
+                <input type="text" placeholder="Last Name" class="col-span-1 rounded-lg border-gray-300 focus:border-primary focus:ring focus:ring-primary/20">
+                <input type="email" placeholder="Email Address" class="col-span-2 rounded-lg border-gray-300 focus:border-primary focus:ring focus:ring-primary/20">
+            </div>
+        </div>
+        <!-- Payment Details -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/30">
+            <h2 class="font-h3 mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-primary">credit_card</span> Payment Method</h2>
+            <div class="space-y-4">
+                <label class="flex items-center gap-3 p-4 border rounded-xl border-primary bg-primary/5 cursor-pointer">
+                    <input type="radio" name="payment" class="text-primary focus:ring-primary" checked>
+                    <span class="font-medium">Credit / Debit Card</span>
+                    <span class="ml-auto flex gap-1">
+                        <span class="material-symbols-outlined text-gray-400">payments</span>
+                    </span>
+                </label>
+                <div class="p-4 border border-gray-200 rounded-xl space-y-4">
+                    <input type="text" placeholder="Card Number" class="w-full rounded-lg border-gray-300 focus:border-primary focus:ring focus:ring-primary/20">
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" placeholder="MM/YY" class="col-span-1 rounded-lg border-gray-300 focus:border-primary focus:ring focus:ring-primary/20">
+                        <input type="text" placeholder="CVC" class="col-span-1 rounded-lg border-gray-300 focus:border-primary focus:ring focus:ring-primary/20">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Order Summary -->
+    <div class="lg:col-span-1" data-aos="fade-up" data-aos-delay="200">
+        <div class="bg-surface-container-low p-6 rounded-2xl shadow-sm sticky top-24">
+            <h2 class="font-h3 mb-4">Order Summary</h2>
+            <div class="space-y-3 mb-6">
+                <div class="flex justify-between text-secondary">
+                    <span>Express Pickup</span>
+                    <span>$15.00</span>
+                </div>
+                <div class="flex justify-between text-secondary">
+                    <span>Distance Fare</span>
+                    <span>$8.50</span>
+                </div>
+                <div class="flex justify-between text-secondary">
+                    <span>Taxes & Fees</span>
+                    <span>$2.10</span>
+                </div>
+                <hr class="border-gray-200">
+                <div class="flex justify-between font-bold text-lg text-on-surface">
+                    <span>Total</span>
+                    <span>$25.60</span>
+                </div>
+            </div>
+            <button class="w-full bg-primary text-white py-4 rounded-xl font-bold text-lg hover:bg-orange-700 transition-colors shadow-lg shadow-primary/20 active:scale-95 transform transition-transform">
+                Pay $25.60
+            </button>
+            <p class="text-center text-xs text-gray-500 mt-4 flex justify-center items-center gap-1">
+                <span class="material-symbols-outlined text-sm">lock</span> Payments are secure and encrypted.
+            </p>
+        </div>
+    </div>
+</div>
+</div>
+</main>
+<footer class="w-full border-t border-gray-200 bg-gray-50 text-center py-6">
+    <p class="text-sm font-sans text-gray-500">© 2024 TruSon. Human Logistics for a Modern World.</p>
+</footer>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ once: true, offset: 50 });</script>
+</body></html>

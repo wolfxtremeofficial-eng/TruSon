@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TruSon - Customer Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#554336",
+                    "on-surface": "#1b1c1c",
+                    "tertiary": "#5d5f5f",
+                    "background": "#fbf9f8",
+                    "surface-variant": "#e4e2e2",
+                    "secondary-fixed-dim": "#c8c6c6",
+                    "inverse-primary": "#ffb77d",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#f2f0f0",
+                    "on-tertiary-container": "#3a3c3c",
+                    "on-secondary-container": "#656464",
+                    "primary-container": "#f28c28",
+                    "surface-container-low": "#f5f3f3",
+                    "surface-container-high": "#e9e8e7",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "secondary-container": "#e4e2e1",
+                    "error": "#ba1a1a",
+                    "on-background": "#1b1c1c",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#a5a6a6",
+                    "on-primary-fixed-variant": "#6e3900",
+                    "inverse-surface": "#303031",
+                    "surface": "#fbf9f8",
+                    "surface-container-highest": "#e4e2e2",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#ffdcc3",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "surface-tint": "#914d00",
+                    "primary-fixed-dim": "#ffb77d",
+                    "on-primary-container": "#5d2f00",
+                    "on-primary": "#ffffff",
+                    "outline": "#887364",
+                    "on-primary-fixed": "#2f1500",
+                    "primary": "#914d00",
+                    "surface-bright": "#fbf9f8",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container": "#efeded",
+                    "secondary-fixed": "#e4e2e1",
+                    "on-secondary-fixed-variant": "#474747",
+                    "outline-variant": "#dbc2b0",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#5f5e5e",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "surface-dim": "#dbdad9",
+                    "on-secondary": "#ffffff"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "h2": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h1": ["Inter"],
+                    "h3": ["Inter"],
+                    "label-md": ["Inter"],
+                    "label-sm": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .step-line::after {
+            content: '';
+            position: absolute;
+            top: 24px;
+            left: 11px;
+            width: 2px;
+            height: calc(100% - 24px);
+            background: #dbc2b0;
+            z-index: 0;
+        }
+        .step-line:last-child::after {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background antialiased">
+<header class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+<nav class="flex items-center justify-between px-6 h-16 max-w-7xl mx-auto w-full">
+<div class="text-2xl font-black tracking-tight text-gray-900">TruSon</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-gray-600 font-medium hover:text-orange-500 transition-all duration-200" href="code.html">Home</a>
+<a class="text-orange-600 border-b-2 border-orange-500 pb-1 font-semibold transition-all duration-200" href="customer.html">Dashboard</a>
+<a class="text-gray-600 font-medium hover:text-orange-500 transition-all duration-200" href="payment.html">Billing</a>
+<a class="text-gray-600 font-medium hover:text-orange-500 transition-all duration-200" href="#">Contact</a>
+</div>
+</nav>
+</header>
+<main class="pt-24 pb-20">
+<div class="max-w-6xl mx-auto px-6">
+<div class="flex items-center justify-between mb-8" data-aos="fade-up">
+    <h1 class="font-h1 text-4xl">Hello, Alex 👋</h1>
+    <button class="bg-surface-container-high text-on-surface px-4 py-2 rounded-xl font-label-sm">View Profile</button>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+    <!-- Active Order Tracking -->
+    <div class="lg:col-span-2 space-y-6">
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/30" data-aos="fade-up" data-aos-delay="100">
+            <div class="flex justify-between items-start mb-6 border-b border-gray-100 pb-4">
+                <div>
+                    <h2 class="font-h3">Active Delivery</h2>
+                    <p class="text-sm text-secondary">Tracking ID: #TRU-89241X</p>
+                </div>
+                <span class="bg-primary-fixed text-primary px-3 py-1 rounded-full font-label-sm">In Transit</span>
+            </div>
+            
+            <!-- Stepper -->
+            <div class="relative pl-4 space-y-8">
+                <!-- Step 1 -->
+                <div class="relative step-line pl-8">
+                    <div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-primary text-white flex items-center justify-center z-10 shadow-sm">
+                        <span class="material-symbols-outlined text-[14px]">check</span>
+                    </div>
+                    <h3 class="font-label-md">Pickup Confirmed</h3>
+                    <p class="text-sm text-secondary">8:30 AM • 123 Maple St</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="relative step-line pl-8">
+                    <div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-primary text-white flex items-center justify-center z-10 shadow-sm shadow-primary/40 animate-pulse">
+                        <div class="w-2 h-2 bg-white rounded-full"></div>
+                    </div>
+                    <h3 class="font-label-md text-primary">Courier En Route</h3>
+                    <p class="text-sm text-secondary">Courier 'Sam' is 10 mins away.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="relative step-line pl-8 opacity-50">
+                    <div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-surface-container-high border-2 border-white flex items-center justify-center z-10"></div>
+                    <h3 class="font-label-md">Delivered</h3>
+                    <p class="text-sm text-secondary">Estimated 9:15 AM</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Interactive Map Mockup -->
+        <div class="bg-gray-100 h-64 rounded-2xl overflow-hidden relative border border-gray-200" data-aos="fade-up" data-aos-delay="200">
+            <!-- Simulated Map Background -->
+            <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cartographer.png')] opacity-50"></div>
+            <!-- Courier Pin -->
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-primary animate-bounce">
+                <span class="material-symbols-outlined text-4xl">location_on</span>
+            </div>
+            <!-- Destination Pin -->
+            <div class="absolute top-1/4 right-1/4 text-gray-500">
+                <span class="material-symbols-outlined text-3xl">flag</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Customer Support Chat -->
+    <div class="lg:col-span-1" data-aos="fade-up" data-aos-delay="300">
+        <div class="bg-white rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col h-[520px]">
+            <div class="p-4 border-b border-gray-100 flex items-center gap-3">
+                <div class="w-10 h-10 bg-primary-container rounded-full flex items-center justify-center text-primary">
+                    <span class="material-symbols-outlined">support_agent</span>
+                </div>
+                <div>
+                    <h2 class="font-h3 text-base">TruSon Support</h2>
+                    <p class="text-xs text-green-600 font-medium">Online</p>
+                </div>
+            </div>
+            
+            <div class="flex-1 p-4 overflow-y-auto space-y-4 bg-surface-container-lowest">
+                <!-- Chat Bubble -->
+                <div class="flex gap-2">
+                    <div class="w-8 h-8 bg-gray-200 rounded-full flex-shrink-0 flex items-center justify-center"><span class="material-symbols-outlined text-[16px] text-gray-500">smart_toy</span></div>
+                    <div class="bg-gray-100 p-3 rounded-2xl rounded-tl-none text-sm text-gray-800">
+                        Hi Alex! I see you have an active delivery (#TRU-89241X). Do you need any help with it?
+                    </div>
+                </div>
+                <!-- User Bubble -->
+                <div class="flex gap-2 flex-row-reverse">
+                    <div class="bg-primary text-white p-3 rounded-2xl rounded-tr-none text-sm">
+                        Can I ask the courier to leave it at the back door?
+                    </div>
+                </div>
+                <!-- Chat Bubble -->
+                <div class="flex gap-2">
+                    <div class="w-8 h-8 bg-gray-200 rounded-full flex-shrink-0 flex items-center justify-center"><span class="material-symbols-outlined text-[16px] text-gray-500">smart_toy</span></div>
+                    <div class="bg-gray-100 p-3 rounded-2xl rounded-tl-none text-sm text-gray-800">
+                        Absolutely. I've updated the delivery notes for Sam. 
+                    </div>
+                </div>
+            </div>
+            
+            <div class="p-3 border-t border-gray-100">
+                <div class="relative">
+                    <input type="text" placeholder="Type a message..." class="w-full pl-4 pr-10 py-3 bg-gray-50 border-none rounded-xl text-sm focus:ring-2 focus:ring-primary/20">
+                    <button class="absolute right-2 top-1/2 transform -translate-y-1/2 text-primary hover:text-orange-700">
+                        <span class="material-symbols-outlined">send</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+</main>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ once: true, offset: 50 });</script>
+</body></html>
